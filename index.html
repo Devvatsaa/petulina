@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Handmade pipe cleaner flowers for gifts and special moments. Explore our collection on Instagram." />
+  <title>Florvia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui']
+          },
+          colors: {
+            blush: '#fde7ef',
+            lavender: '#f0e8ff',
+            beige: '#f8f0e3',
+            rose: '#f472b6',
+            plum: '#7c3aed'
+          },
+          boxShadow: {
+            soft: '0 10px 30px rgba(124, 58, 237, 0.08)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .glass {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .fade-up {
+      animation: fadeUp .6s ease both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-blush via-lavender to-beige text-slate-800">
+  <a href="https://www.instagram.com/_petulina__/" target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-violet-500 px-4 py-3 text-sm font-semibold text-white shadow-lg transition hover:scale-105" aria-label="View on Instagram">
+    <span>📸</span>
+    <span>Instagram</span>
+  </a>
+
+  <header class="sticky top-0 z-40 border-b border-white/40 glass">
+    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="#home" class="text-base font-bold text-plum sm:text-lg">Florvia</a>
+      <ul class="hidden items-center gap-6 text-sm font-medium md:flex">
+        <li><a href="#home" class="transition hover:text-plum">Home</a></li>
+        <li><a href="#collection" class="transition hover:text-plum">Collection</a></li>
+        <li><a href="#how-it-works" class="transition hover:text-plum">How It Works</a></li>
+        <li><a href="#contact" class="transition hover:text-plum">Contact</a></li>
+      </ul>
+      <a href="https://www.instagram.com/_petulina__/" target="_blank" rel="noopener" class="rounded-full bg-plum px-4 py-2 text-sm font-semibold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-violet-700">View Page</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="mx-auto grid max-w-6xl items-center gap-8 px-4 py-12 sm:px-6 md:grid-cols-2 md:py-16">
+      <div class="fade-up">
+        <p class="mb-3 inline-flex rounded-full bg-white/70 px-3 py-1 text-xs font-semibold text-plum">Trusted by 50+ customers • Secure UPI payments</p>
+        <h1 class="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">Handmade Flowers That Never Wilt 🌸</h1>
+        <p class="mt-4 text-sm text-slate-700 sm:text-base">Beautiful, customizable pipe cleaner flowers for gifts and special moments. Crafted by hand, wrapped with care, and delivered across India.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="https://www.instagram.com/_petulina__/" target="_blank" rel="noopener" class="rounded-full bg-plum px-5 py-3 text-sm font-semibold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-violet-700">View on Instagram</a>
+          <a href="#collection" class="rounded-full border border-plum/25 bg-white/70 px-5 py-3 text-sm font-semibold text-plum transition hover:bg-white">View Collection</a>
+        </div>
+      </div>
+      <div class="fade-up md:justify-self-end">
+        <img src="assets/images/products/Wallpaper.jpeg" alt="Aesthetic handmade flower arrangement" class="h-72 w-full rounded-3xl object-cover shadow-soft sm:h-96" fetchpriority="high" />
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 pb-6 sm:px-6">
+      <div class="grid grid-cols-1 gap-3 rounded-3xl bg-white/70 p-4 text-center shadow-soft sm:grid-cols-3">
+        <p class="text-sm font-semibold">50+ Happy Customers</p>
+        <p class="text-sm font-semibold">Handmade with Love</p>
+        <p class="text-sm font-semibold">Pan-India Delivery</p>
+      </div>
+    </section>
+
+    <section id="collection" class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <div class="mb-6 flex items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900">Our Flower Collection</h2>
+          <p class="mt-1 text-sm text-slate-600">Pick your favorite piece and explore more on Instagram.</p>
+        </div>
+        <span class="rounded-full bg-rose/20 px-3 py-1 text-xs font-semibold text-rose-700">Best Sellers highlighted</span>
+      </div>
+
+      <div id="product-grid" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"></div>
+    </section>
+
+    <section id="manage-products" class="mx-auto hidden max-w-6xl px-4 pb-2 sm:px-6">
+      <div class="rounded-2xl border border-plum/20 bg-white/80 p-5 shadow-soft">
+        <h3 class="text-lg font-semibold text-slate-900">Manage Products (Hidden Admin)</h3>
+        <p class="mt-1 text-xs text-slate-600">This panel is shown only in admin mode. Add image, title, price and description without editing code.</p>
+        <form id="product-form" class="mt-4 grid gap-3 sm:grid-cols-2">
+          <input id="product-image" type="file" accept="image/*" required class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm" />
+          <input id="product-name" type="text" placeholder="Product title" required class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm" />
+          <input id="product-price" type="number" min="0" step="1" placeholder="Price in INR (e.g. 499)" required class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm" />
+          <input id="product-description" type="text" placeholder="Short description" class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm" />
+          <input id="admin-key" type="password" placeholder="Admin passcode" class="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm" />
+          <button type="submit" class="rounded-full bg-plum px-4 py-2 text-sm font-semibold text-white transition hover:bg-violet-700">Add Product</button>
+          <button id="reset-products" type="button" class="rounded-full border border-plum/30 bg-white px-4 py-2 text-sm font-semibold text-plum transition hover:bg-plum/5">Reset to default</button>
+        </form>
+        <p id="admin-message" class="mt-3 text-xs text-slate-600"></p>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 pb-10 sm:px-6">
+      <div class="rounded-3xl border border-rose/20 bg-white/75 p-5 text-center shadow-soft">
+        <span class="mb-2 inline-block rounded-full bg-rose/20 px-3 py-1 text-xs font-semibold text-rose-700">Slots fill fast</span>
+        <p class="text-lg font-semibold text-slate-900">Limited handmade pieces available each day.</p>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <h2 class="text-2xl font-bold text-slate-900">How It Works</h2>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="rounded-2xl bg-white/80 p-4 shadow-soft">
+          <p class="text-2xl">🎨</p>
+          <h3 class="mt-2 font-semibold">1. Choose your design</h3>
+          <p class="mt-1 text-sm text-slate-600">Select from our collection or share a custom color idea.</p>
+        </article>
+        <article class="rounded-2xl bg-white/80 p-4 shadow-soft">
+          <p class="text-2xl">💬</p>
+          <h3 class="mt-2 font-semibold">2. Open Instagram page</h3>
+          <p class="mt-1 text-sm text-slate-600">Tap view button and check recent uploads, reels, and highlights.</p>
+        </article>
+        <article class="rounded-2xl bg-white/80 p-4 shadow-soft">
+          <p class="text-2xl">✅</p>
+          <h3 class="mt-2 font-semibold">3. Confirm details in DM</h3>
+          <p class="mt-1 text-sm text-slate-600">Share preferred design, quantity, delivery location, and timing.</p>
+        </article>
+        <article class="rounded-2xl bg-white/80 p-4 shadow-soft">
+          <p class="text-2xl">🚚</p>
+          <h3 class="mt-2 font-semibold">4. Delivered to your door</h3>
+          <p class="mt-1 text-sm text-slate-600">Shipped quickly via Shiprocket or Shadowsfax.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <h2 class="text-2xl font-bold text-slate-900">Loved By Gifting Customers</h2>
+      <div class="mt-6 grid gap-4 md:grid-cols-3">
+        <blockquote class="rounded-2xl bg-white/80 p-5 shadow-soft">
+          <p class="text-sm">"I gave this bouquet for my sister's birthday. She thought it was too pretty to be handmade. Worth every rupee!"</p>
+          <footer class="mt-3 text-xs font-semibold text-slate-600">Priya N., Pune</footer>
+        </blockquote>
+        <blockquote class="rounded-2xl bg-white/80 p-5 shadow-soft">
+          <p class="text-sm">"The custom colors matched our engagement decor perfectly. Fast response on Instagram and smooth delivery."</p>
+          <footer class="mt-3 text-xs font-semibold text-slate-600">Rohit K., Jaipur</footer>
+        </blockquote>
+        <blockquote class="rounded-2xl bg-white/80 p-5 shadow-soft">
+          <p class="text-sm">"It feels premium and super thoughtful. My partner still keeps it on the desk and smiles every day."</p>
+          <footer class="mt-3 text-xs font-semibold text-slate-600">Ayesha M., Bengaluru</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <h2 class="text-2xl font-bold text-slate-900">FAQs</h2>
+      <div class="mt-5 space-y-3">
+        <details class="rounded-xl bg-white/80 p-4 shadow-soft">
+          <summary class="cursor-pointer font-semibold">Delivery time?</summary>
+          <p class="mt-2 text-sm text-slate-600">Most orders ship within 2-4 days. Custom bouquets may take 4-6 days based on design complexity.</p>
+        </details>
+        <details class="rounded-xl bg-white/80 p-4 shadow-soft">
+          <summary class="cursor-pointer font-semibold">Customization available?</summary>
+          <p class="mt-2 text-sm text-slate-600">Yes. You can choose colors, bouquet size, wrapping style, and add a short personalized note.</p>
+        </details>
+        <details class="rounded-xl bg-white/80 p-4 shadow-soft">
+          <summary class="cursor-pointer font-semibold">Payment methods?</summary>
+          <p class="mt-2 text-sm text-slate-600">UPI payments are accepted (GPay, PhonePe, Paytm, BHIM). Payment details are shared on Instagram DM.</p>
+        </details>
+        <details class="rounded-xl bg-white/80 p-4 shadow-soft">
+          <summary class="cursor-pointer font-semibold">Return/refund?</summary>
+          <p class="mt-2 text-sm text-slate-600">As each piece is handmade to order, returns are limited. If there is any damage, contact us within 24 hours for help.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <div class="rounded-3xl bg-white/80 p-6 text-center shadow-soft">
+        <h2 class="text-2xl font-bold text-slate-900">Ready to Surprise Someone?</h2>
+        <p class="mt-2 text-sm text-slate-600">Visit our Instagram page and message us to customize your order.</p>
+        <a href="https://www.instagram.com/_petulina__/" target="_blank" rel="noopener" class="mt-5 inline-block rounded-full bg-plum px-6 py-3 text-sm font-semibold text-white transition hover:bg-violet-700">View on Instagram</a>
+        <p class="mt-4 text-sm">Instagram: <a class="font-semibold text-plum hover:underline" href="https://www.instagram.com/_petulina__/" target="_blank" rel="noopener">@_petulina__</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/50 py-6">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 text-center text-sm text-slate-600 sm:flex-row sm:px-6 sm:text-left">
+      <p><span class="font-semibold text-slate-800">Florvia</span> • Flowers made by hand, memories made to last.</p>
+      <a href="https://www.instagram.com/_petulina__/" target="_blank" rel="noopener" class="font-semibold text-plum hover:underline">@_petulina__</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
